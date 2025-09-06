@@ -1,0 +1,55 @@
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+/* .buttonc{
+    border-radius: 20px;
+    border-style: unset;
+    height: 40px;
+    width: 100px;
+    background: #0b0a0a;
+    color: #adb5bd;
+    padding: 2px;
+} */
+.no-auth{
+ background: #adb5bd;
+}
+
+.buttonc {
+    border-radius: 20px;
+    border-style: unset;
+    height: 40px;
+    width: 100px;
+    background: #0b0a0a;
+    color: #adb5bd;
+    padding: 2px;
+    
+    /* Additions */
+    font-weight: 600;                  /* Make button text slightly bolder */
+    font-size: 16px;                   /* Comfortable font size */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3); /* Subtle shadow for depth */
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    cursor: pointer;                   /* Pointer cursor on hover */
+    outline: none;                    /* Remove default focus outline */
+}
+
+/* Hover state */
+.buttonc:hover {
+    background: #1c1b1b;              /* Slightly lighter black for hover */
+    color: #ffffff;                   /* Bright white text on hover */
+    box-shadow: 0 6px 10px rgba(0,0,0,0.5); /* Stronger shadow */
+    transform: translateY(-2px);      /* Lift effect */
+}
+
+/* Focus state for accessibility */
+.buttonc:focus {
+    outline: 2px solid #f0ad4e;       /* Orange outline */
+    outline-offset: 2px;
+}
+
+/* Active / pressed state */
+.buttonc:active {
+    background: #000000;              /* Solid black on click */
+    box-shadow: none;
+    transform: translateY(0);
+}

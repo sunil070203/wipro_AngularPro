@@ -1,0 +1,58 @@
+<br>
+<div class="signcontainer">
+    <mat-card appearance="outlined">
+        <mat-card-content>
+ 
+             <form class="forms">
+        <br>
+<mat-card-title style="text-align: center;" > SignUp Form</mat-card-title><br><br>
+                <!-- name -->
+                <mat-form-field appearance="outline">
+                    <mat-label>Enter Your Name</mat-label>
+                    <input matInput placeholder="Name">
+                </mat-form-field> <br>
+                 <!-- email -->
+
+                <mat-form-field appearance="outline">
+                    <mat-label>Enter Your Email</mat-label>
+                    <input matInput placeholder="Email" required>
+                </mat-form-field> <br>
+                <!-- num -->
+
+                 <!-- <mat-form-field appearance="outline">
+                    <mat-label>Enter Your Phone Number</mat-label>
+                    <input matInput placeholder="Phone Number" type="number" >
+                </mat-form-field> <br> -->
+ 
+                 <!-- password -->
+
+                <mat-form-field appearance="outline">
+                    <mat-label>Enter your password</mat-label>
+                    <input matInput [type]="hide() ? 'password' : 'text'" />
+                    <button mat-icon-button matSuffix (click)="clickEvent($event)" [attr.aria-label]="'Hide password'"
+                        [attr.aria-pressed]="hide()">
+                        <mat-icon>{{hide() ? 'visibility_off' : 'visibility'}}</mat-icon>
+                    </button>
+                </mat-form-field> <br>
+ 
+                <mat-form-field appearance="outline">
+                    <mat-label>Confirm your password</mat-label>
+                    <input matInput [type]="hide() ? 'password' : 'text'" />
+                    <button mat-icon-button matSuffix (click)="clickEvent($event)" [attr.aria-label]="'Hide password'"
+                        [attr.aria-pressed]="hide()">
+                        <mat-icon>{{hide() ? 'visibility_off' : 'visibility'}}</mat-icon>
+                    </button>
+                </mat-form-field>
+                <br><br>
+
+                
+                 <!-- submit -->
+
+                 <button id="submitb" style="">Signup</button>
+            </form>
+ 
+        </mat-card-content>
+    </mat-card>
+ 
+ 
+</div>

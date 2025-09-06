@@ -1,0 +1,51 @@
+.hero-banner {
+  position: relative;
+  height: 95vh;
+  background: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1470&q=80') center center/cover no-repeat;
+}
+
+.hero-banner .overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.hero-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Scroll indicator styling */
+.scroll-indicator {
+  width: 35px;
+  height: 60px;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  position: relative;
+  margin: 0 auto;
+}
+
+.scroll-indicator .mouse {
+  display: block;
+  width: 6px;
+  height: 12px;
+  background-color: #fff;
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 3px;
+  animation: scroll 1.5s infinite;
+}
+
+@keyframes scroll {
+  0% {
+    opacity: 1;
+    top: 8px;
+  }
+  100% {
+    opacity: 0;
+    top: 30px;
+  }
+}

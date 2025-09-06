@@ -1,0 +1,38 @@
+.signcontainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}  
+#submitb{
+    background: #000;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.forms {
+   
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* subtle default shadow */
+    border-radius: 8px; /* smooth rounded corners */
+    padding: 20px;
+    background-color: #fff; /* white background to highlight shadow */
+}
+
+/* Hover effect: elevate and brighten shadow */
+.forms:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transform: translateY(-4px); /* slight lift */
+    cursor: pointer; /* optional pointer on hover */
+}
+.forms{
+    width: 80%;
+}
+#submitb{
+    background: #000;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}

@@ -1,0 +1,34 @@
+<br>
+<div class="signcontainer">
+ 
+    <mat-card appearance="outlined">
+        <mat-card-content>
+ 
+            <form class="forms">
+                        <br><mat-card-title style="text-align: center;" > Log In </mat-card-title><br><br>
+
+                <mat-form-field appearance="outline">
+                    <mat-label>Enter Your Email</mat-label>
+                    <input matInput placeholder="Email" required>
+                </mat-form-field> <br>
+
+                 <!-- password -->
+
+                <mat-form-field appearance="outline">
+                    <mat-label>Enter your password</mat-label>
+                    <input matInput [type]="hide() ? 'password' : 'text'" />
+                    <button mat-icon-button matSuffix (click)="clickEvent($event)" [attr.aria-label]="'Hide password'"
+                        [attr.aria-pressed]="hide()">
+                        <mat-icon>{{hide() ? 'visibility_off' : 'visibility'}}</mat-icon>
+                    </button>
+                </mat-form-field> <br>                
+                 <!-- submit -->
+
+                 <button id="submitb" style="text-align-last: center;">Signup</button>
+            </form>
+ 
+        </mat-card-content>
+    </mat-card>
+ 
+ 
+</div>

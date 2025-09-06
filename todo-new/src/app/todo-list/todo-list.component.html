@@ -1,0 +1,13 @@
+<input [(ngModel)]="newTask.taskDesc" placeholder="Task description">
+<select [(ngModel)]="newTask.priority">
+  <option>Low</option>
+  <option>Medium</option>
+  <option>High</option>
+</select>
+<button (click)="addTask()">Add Task</button>
+<ul>
+  <li *ngFor="let task of tasks">
+    {{ task.taskDesc }} [{{ task.priority }}]
+    <button (click)="deleteTask(task.id)">Delete</button>
+  </li>
+</ul>

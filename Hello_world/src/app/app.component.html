@@ -1,0 +1,20 @@
+<!-- class binding -->
+
+<button [class.active]="anything">Click Me</button>
+
+
+<!-- Style-Binding -->
+ 
+ 
+ <div [style.color]= "isHighLighted?'green':'blue'"> Inline Styling </div>
+ <div [style.background-color]="isAnything?'green':'black'">One more css styling</div>
+ <br><br><br><br>
+
+
+
+ <!-- Template-Rference_Vsariable/ -->
+
+ <input type="text" placeholder="Enter Your Name" #user>  <br><br>
+ <button (click)="showname(user.value)">Click Here</button>
+<br><br>
+<h1> {{typedname}}</h1>
